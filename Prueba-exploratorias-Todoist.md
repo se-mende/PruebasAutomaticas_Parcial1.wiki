@@ -18,3 +18,13 @@ Al dirigirnos por primera vez a la página podemos ver la página principal
 Damos click en signup arriba a la derecha
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Signup.png" width="500">
+
+### login
+Damos click en login arriba a la derecha
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Login.png" width="500">
+
+### Página principal una vez logueado
+Al loguearnos, nos aparece la siguiente pantalla
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Main.png" width="500">

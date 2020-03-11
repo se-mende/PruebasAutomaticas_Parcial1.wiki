@@ -13,7 +13,7 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 * [Signup](#signup)
 * [Login](#login)
 * [Today](#today)
-    *[Agregar Tarea](#add-task)
+    * [Agregar Tarea](#add-task)
 * [Next 7 days](#next-7-days)
 * [Projects](#projects)
 * [Productivity](#productivity)

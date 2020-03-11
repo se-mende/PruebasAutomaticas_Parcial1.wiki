@@ -21,6 +21,7 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 * [Notifications](#notifications)
 * [Configuración](#configuración)
 
+![](https://www.lucidchart.com/publicSegments/view/fb5fd351-5fef-4ac0-bb19-c70c04f58fb2/image.png)
 
 ## Home page
 Al dirigirnos por primera vez a la página podemos ver la página principal.

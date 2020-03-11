@@ -38,3 +38,23 @@ En esta pantalla podemos ver las cosas que tenemos pendientes por hacer que son 
 En esta pantalla podemos ver las cosas que tenemos pendientes por hacer que son de hoy y hasta dentro de 7 días.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Next%207%20days.png" width="500">
+
+### Projects
+Acá podemos ver las cosas por hacer agrupadas por proyecto
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Project.png" width="500">
+
+### Productivity
+Este menú nos permite ver qué tantas cosas he completado hoy y así medir mi productividad.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Productivity.png" width="500">
+
+### Notifications
+Notificaciones pueden ser vistas en este menu.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Notifications.png" width="500">
+
+### Configuración
+El menú de configuración se muestra arriba a la derecha
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Setup.png" width="500">

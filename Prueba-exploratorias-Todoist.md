@@ -9,6 +9,17 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 
 ## Navegabilidad
 
+* [Home page](#home-page)
+* [Signup](#signup)
+* [Login](#login)
+* [Today](#today)
+* [Next 7 days](#next-7-days)
+* [Projects](#projects)
+* [Productivity](#productivity)
+* [Notifications](#notifications)
+* [Configuración](#configuración)
+
+
 ### Home page
 Al dirigirnos por primera vez a la página podemos ver la página principal.
 
@@ -19,7 +30,7 @@ Damos click en signup arriba a la derecha.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Signup.png" width="500">
 
-### login
+### Login
 Damos click en login arriba a la derecha.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Login.png" width="500">

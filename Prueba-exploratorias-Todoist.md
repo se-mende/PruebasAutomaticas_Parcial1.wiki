@@ -12,6 +12,7 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 * [Home page](#home-page)
 * [Signup](#signup)
 * [Login](#login)
+* [Inbox](#inbox)
 * [Today](#today)
     * [Agregar Tarea](#add-task)
 * [Next 7 days](#next-7-days)
@@ -40,6 +41,11 @@ Damos click en login arriba a la derecha.
 Al loguearnos, nos aparece la siguiente pantalla.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Main.png" width="500">
+
+## Inbox
+En esta pantalla podemos crear notas rápidas.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Inbox.png" width="500">
 
 ## Today
 En esta pantalla podemos ver las cosas que tenemos pendientes por hacer que son para hoy.

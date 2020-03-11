@@ -10,21 +10,31 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 ## Navegabilidad
 
 ### Home page
-Al dirigirnos por primera vez a la página podemos ver la página principal
+Al dirigirnos por primera vez a la página podemos ver la página principal.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Home.png" width="500">
 
 ### Signup
-Damos click en signup arriba a la derecha
+Damos click en signup arriba a la derecha.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Signup.png" width="500">
 
 ### login
-Damos click en login arriba a la derecha
+Damos click en login arriba a la derecha.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Login.png" width="500">
 
 ### Página principal una vez logueado
-Al loguearnos, nos aparece la siguiente pantalla
+Al loguearnos, nos aparece la siguiente pantalla.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Main.png" width="500">
+
+### Today
+En esta pantalla podemos ver las cosas que tenemos pendientes por hacer que son para hoy.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Today.png" width="500">
+
+### Next 7 days
+En esta pantalla podemos ver las cosas que tenemos pendientes por hacer que son de hoy y hasta dentro de 7 días.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Next%207%20days.png" width="500">

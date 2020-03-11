@@ -13,6 +13,7 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 * [Signup](#signup)
 * [Login](#login)
 * [Today](#today)
+    *[Agregar Tarea](#add-task)
 * [Next 7 days](#next-7-days)
 * [Projects](#projects)
 * [Productivity](#productivity)
@@ -20,30 +21,35 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 * [Configuración](#configuración)
 
 
-### Home page
+## Home page
 Al dirigirnos por primera vez a la página podemos ver la página principal.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Home.png" width="500">
 
-### Signup
+## Signup
 Damos click en signup arriba a la derecha.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Signup.png" width="500">
 
-### Login
+## Login
 Damos click en login arriba a la derecha.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Login.png" width="500">
 
-### Página principal una vez logueado
+## Página principal una vez logueado
 Al loguearnos, nos aparece la siguiente pantalla.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Main.png" width="500">
 
-### Today
+## Today
 En esta pantalla podemos ver las cosas que tenemos pendientes por hacer que son para hoy.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Today.png" width="500">
+
+### Add Task
+En esta pantalla podemos agregar tareas.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Add%20task.png" width="500">
 
 ### Next 7 days
 En esta pantalla podemos ver las cosas que tenemos pendientes por hacer que son de hoy y hasta dentro de 7 días.

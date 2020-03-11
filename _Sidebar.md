@@ -1,5 +1,5 @@
 * [Home](https://github.com/dtmaciasca/pruebas-automaticas/wiki)
 1. [Pruebas exploratorias](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-exploratorias)
     1. [Todoist](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Prueba-exploratorias-Todoist)
-    1. [RedReader](https://github.com/dtmaciasca/pruebas-automaticas/wiki/Pruebas-exploratorias-(Wikipedia))
+    1. [RedReader](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-exploratorias-RedReader)
     

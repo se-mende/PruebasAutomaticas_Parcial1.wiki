@@ -4,8 +4,6 @@ Se probó la página web provista para el parcial desde Chrome en un Mac con Mac
 
 URL: https://todoist.com/
 
-
-
 # Interacción con la aplicación
 En esta sección observaremos la navegabilidad de la aplicación y las funciones a las que un usuario accede. Primero se presentará un mapeo de esta y luego pantallazos específicos de la aplicación.
 
@@ -16,3 +14,7 @@ Al dirigirnos por primera vez a la página podemos ver la página principal
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Home.png" width="500">
 
+### Signup
+Damos click en signup arriba a la derecha
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Signup.png" width="500">

@@ -11,9 +11,6 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 
 ## Navegabilidad
 
-
-![](https://www.lucidchart.com/publicSegments/view/3c71d9f1-900f-45eb-9247-a304587cfb37/image.png)
-
 ### Home page
 Al dirigirnos por primera vez a la página podemos ver la página principal
 

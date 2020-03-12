@@ -27,7 +27,7 @@ La Apk de la app original debe ser capáz de aguantar las acciones hechas por un
 Realizar pruebas aleatoriamente con el siguiente comando:
 
 ~~~
-$ adb shell monkey -p org.wikipedia.alpha -v 10000
+$ adb shell monkey -p org.quantumbadger.redreader -v 10000
 ~~~
 
 # Tipos y niveles de pruebas

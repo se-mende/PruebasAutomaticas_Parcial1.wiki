@@ -35,3 +35,10 @@ Realizar pruebas aleatoriamente con el siguiente comando:
 | Nivel de prueba  | Tipo de prueba  |
 |---|---|
 | Pruebas de sistema   | Monkey testing  |
+
+# Resultados
+## RedReader original
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Random/Monkey%20RedReader%20original.gif)
+
+## RedReader modificado
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Random/Monkey%20RedReader%20Modificada.gif)

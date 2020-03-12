@@ -21,6 +21,8 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
     * [Filtro comentarios](#filtro-comentarios)
 * [Submit post](#submit-post)
 
+![](https://www.lucidchart.com/publicSegments/view/8ddc2f75-07a2-4c54-99aa-cd14702a1001/image.png)
+
 ## Home
 Al dirigirnos por primera vez a la app podemos ver la página principal.
 

@@ -10,21 +10,41 @@ En esta sección observaremos la navegabilidad de la aplicación y las funciones
 ## Navegabilidad
 
 * [Home page](#home-page)
-* [Signup](#signup)
-* [Login](#login)
-* [Inbox](#inbox)
-* [Today](#today)
-    * [Agregar Tarea](#add-task)
-* [Next 7 days](#next-7-days)
-* [Projects](#projects)
-* [Productivity](#productivity)
-* [Notifications](#notifications)
-* [Configuración](#configuración)
+* [Accounts](#accounts)
+    * [Login](#login)
+* [Themes](#themes)
+* [Settings](#settings)
+* [Front page](#front-page)
+* [All Subreddits](#all-subreddits)
+* [Canál cualquiera](#canál-cualquiera)
+    * [Comentarios](#comentarios)
+    * [Filtro comentarios](#filtro-comentarios)
+* [Submit post](#submit-post)
 
 ## Home
 Al dirigirnos por primera vez a la app podemos ver la página principal.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Home.png" width="500">
+
+## Accounts
+Desde la página de inicio, oprimimos los punticos (arriba a la derecha) y damos click en Accounts.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Accounts.png" width="500">
+
+### Login
+Desde Accounts podemos loguearnos con un usuario registrado.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Login.png" width="500">
+
+## Themes
+Podemos configurar la apariencia de la aplicación desde esta pantalla.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Themes.png" width="500">
+
+## Settings
+Podemos configurar la aplicación desde esta pantalla.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Settings.png" width="500">
 
 ## Front page
 Damos click en Front page.
@@ -35,3 +55,23 @@ Damos click en Front page.
 Damos click en all Subreddits.
 
 <img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/All%20Subreddits.png" width="500">
+
+## Canál cualquiera
+Podemos ver otros canales en la lista abajo.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Canal.png" width="500">
+
+### Comentarios
+Desde un canal, podemos ver los comentarios dando click en el botón de la derecha de cada post
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Comentarios.png" width="500">
+
+### Filtro comentarios
+Desde una lista de comentarios, podemos filtrarlos de diferentes maneras
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Filtro%20comentarios.png" width="500">
+
+## Submit post
+Desde un canál, se puede mandar un post nuevo.
+
+<img src="https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/Submit%20post.png" width="500">

@@ -35,3 +35,6 @@ Se desarrolla una prueba en Cypress que ejecuta de manera aleatoria los siguient
 | Nivel de prueba  | Tipo de prueba  |
 |---|---|
 | Pruebas de sistema   | Monkey testing  |
+
+# Resultados
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Random/Monkey%20Todoist.gif)

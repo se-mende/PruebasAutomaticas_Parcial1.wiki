@@ -20,17 +20,15 @@ Se probó la app RedReader. Esta app es un lector de reddit no oficial de códig
 
 # Objetivos del proceso de pruebas.  
 
-* Realizar pruebas BDT de las funcionalidades Core. 
+* Realizar pruebas BDT de las funcionalidades Core en busca de errores en la aplicación. 
 * Realizar las pruebas en Calabash. 
-* Conocer el flujo de las funcionalidades principales.
 
 # Funcionalidades a probar 
 
 Tipos de pruebas que se realizaron con los elementos anteriores descritos en la estrategia:  
 
-* Búsqueda de artículos
-* Login
-* Cambiar idioma
+* Links de la página principal
+* Links del menú de configuración
 
 # Tipos y niveles de pruebas 
 

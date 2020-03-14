@@ -1,1 +1,39 @@
-# Pruebas BDT RedReader
+# Descripción de la app
+
+<img src="https://lh3.googleusercontent.com/BvrKqta6K73LA2KsUSv9P2sqQ5SWjf5Zj1zxjlOYAYVQO4tlpK3dLxM_J8agIcC933o" width="200">
+
+Se probó la app RedReader. Esta app es un lector de reddit no oficial de código abierto. Permite navegar contenido de esta popular red social.
+
+**Página**: https://play.google.com/store/apps/details?id=org.quantumbadger.redreader
+
+# Contexto de ejecución 
+
+## Tiempo disponible para pruebas: 
+
+* 3 horas semanales de 1 persona. 
+
+## Recursos del proyecto: 
+
+* Maquina local Mac
+* Código fuente
+* Emulador Android Studio
+
+# Objetivos del proceso de pruebas.  
+
+* Realizar pruebas BDT de las funcionalidades Core. 
+* Realizar las pruebas en Calabash. 
+* Conocer el flujo de las funcionalidades principales.
+
+# Funcionalidades a probar 
+
+Tipos de pruebas que se realizaron con los elementos anteriores descritos en la estrategia:  
+
+* Búsqueda de artículos
+* Login
+* Cambiar idioma
+
+# Tipos y niveles de pruebas 
+
+**Nivel de prueba:** Pruebas de aceptación 
+
+**Tipo de prueba:** Pruebas E2E 

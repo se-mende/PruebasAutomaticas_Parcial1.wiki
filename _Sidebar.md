@@ -5,3 +5,4 @@
 1. [Pruebas random](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-Random)
     1. [Todoist](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-Random-Todoist)
     1. [RedReader](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-Random-RedReader)
+1. [Pruebas BDT](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-BDT)

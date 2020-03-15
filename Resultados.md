@@ -15,8 +15,8 @@ Luego de haber corrido la suite de pruebas para la aplicación RedReader limpia 
 
 ### 2. Desde el menú principal, el link de _Front Page_ redirige a la sección de _All Subreddits_.
 ### 3. Desde el menú principal, el link de _All Subreddits_ redirige a la sección de _Front Page_.
-### 4. Al ingresar al menú flotante, y darle tap a _Accounts_, esta no abre.
-### 5. Al ingresar al menú flotante, y darle tap a _Themes_, esta redirige a _Accounts_.
+### 4. Al ingresar al menú flotante (tres puntitos), y darle tap a _Accounts_, esta no abre.
+### 5. Al ingresar al menú flotante (tres puntitos), y darle tap a _Themes_, esta redirige a _Accounts_.
 
 ## Errores descubiertos con pruebas exploratorias
 

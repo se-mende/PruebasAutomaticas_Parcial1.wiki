@@ -32,5 +32,5 @@ Se van a comparar todas aquella pantallas que hacen parte del flujo principal de
 
 | Nivel de prueba  | Tipo de prueba  |
 |---|---|
-| E2E   | Aceptación  |
+| Aceptación | E2E |
 

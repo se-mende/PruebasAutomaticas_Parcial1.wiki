@@ -49,3 +49,7 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 ## Post Detail
 
 ![](https://github.com/se-mende/PruebasAutomaticas_Parcial1/raw/master/VRT/RedReader/compare-images-output/post-detail.png)
+
+## Options
+
+![](https://github.com/se-mende/PruebasAutomaticas_Parcial1/raw/master/VRT/RedReader/compare-images-output/options.png)

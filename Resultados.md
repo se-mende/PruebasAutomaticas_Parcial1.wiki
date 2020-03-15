@@ -1,5 +1,3 @@
-# Resultados
-
 Luego de haber corrido la suite de pruebas para la aplicación RedReader limpia y modificada, se encontraron los siguientes errores:
 
 * [Random testing](#errores-descubiertos-con-random-testing)

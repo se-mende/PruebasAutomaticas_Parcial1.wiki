@@ -2,6 +2,11 @@
 
 Luego de haber corrido la suite de pruebas para la aplicación RedReader limpia y modificada, se encontraron los siguientes errores:
 
+* [Random testing](#errores-descubiertos-con-random-testing)
+* [E2E testing](#errores-descubiertos-con-e2e-testing)
+* [Pruebas exploratorias](#errores-descubiertos-con-pruebas-exploratorias)
+* [Visual Regression testing](#errores-descubiertos-con-visual-regression-testing)
+
 ## Errores descubiertos con Random Testing
 
 * La aplicación falla con un crash cuando nos dirigimos a la sección de "What´s New" dentro de "About" (Menu -> Settings -> About -> What´s New)

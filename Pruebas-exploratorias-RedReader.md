@@ -7,6 +7,18 @@ URL: https://play.google.com/store/apps/details?id=org.quantumbadger.redreader
 # Interacción con la aplicación
 En esta sección observaremos la navegabilidad de la aplicación y las funciones a las que un usuario accede. Primero se presentará un mapeo de esta y luego pantallazos específicos de la aplicación.
 
+## Droidbot Results
+
+Se utilizó Droidbot para hacer un primer barrido exploratorio
+
+### Limpia
+
+![](https://github.com/se-mende/PruebasAutomaticas_Parcial1/raw/master/VRT/RedReader/droidbot-exploration/app-limpia.png)
+
+### Modificada
+
+![](https://github.com/se-mende/PruebasAutomaticas_Parcial1/raw/master/VRT/RedReader/droidbot-exploration/app-modificada.png)
+
 ## Navegabilidad
 
 * [Home page](#home-page)

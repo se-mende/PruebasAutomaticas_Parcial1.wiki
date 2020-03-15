@@ -42,6 +42,6 @@ Luego de haber corrido la suite de pruebas para la aplicación RedReader limpia 
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%209.png)
 
-### 11. En la sección de _About_ (Menu -> Settings -> Menus -> Post Context Menu Items), se ve una opcion que no deberia estar presente.
+### 11. En la sección de _About_ (Menu -> Settings -> Menus -> Post Context Menu Items), se ve una opcion que no deberia estar presente (View in MISO-4208 Browser).
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%2011.png)

@@ -42,7 +42,3 @@ Realizar pruebas aleatoriamente con el siguiente comando:
 
 ## RedReader modificado
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Random/Monkey%20RedReader%20Modificada.gif)
-
-# Resultados
-
-![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/E2E%20RedReader.gif)

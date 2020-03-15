@@ -41,3 +41,7 @@ Luego de haber corrido la suite de pruebas para la aplicación RedReader limpia 
 ### 10. En la sección de _About_ (Menu -> Settings -> About), _License_ y _What´s New_ están en orden contrario.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%209.png)
+
+### 11. En la sección de _About_ (Menu -> Settings -> Menus -> Post Context Menu Items), se ve una opcion que no deberia estar presente.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%2011.png)

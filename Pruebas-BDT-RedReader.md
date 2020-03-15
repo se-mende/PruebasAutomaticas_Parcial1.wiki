@@ -35,3 +35,7 @@ Tipos de pruebas que se realizaron con los elementos anteriores descritos en la 
 **Nivel de prueba:** Pruebas de aceptación 
 
 **Tipo de prueba:** Pruebas E2E 
+
+# Resultados
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/RedReader/E2E%20RedReader.gif)

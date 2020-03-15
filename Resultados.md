@@ -34,9 +34,7 @@ Luego de haber corrido la suite de pruebas para la aplicación RedReader limpia 
 
 * En el menú principal, no hay divisor que dice _Subscribed Subreddits_.
 
-![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%207_1.png)
-
-![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%207_2.png)
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%207.png)
 
 * En los comentarios de un post, el color de los usuarios es diferente.
 

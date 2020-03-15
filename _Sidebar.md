@@ -8,4 +8,6 @@
 1. [Pruebas BDT](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-BDT)
     1. [Todoist](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-BDT-Todoist)
     1. [RedReader](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Pruebas-BDT-RedReader)
+1. [VRT](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/VRT)
+    1. [RedReader](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/VRT-RedReader)
 1. [Errores encontrados RedReader](https://github.com/se-mende/PruebasAutomaticas_Parcial1/wiki/Resultados)

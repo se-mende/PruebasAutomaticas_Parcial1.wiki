@@ -34,5 +34,3 @@ Se van a comparar todas aquella pantallas que hacen parte del flujo principal de
 |---|---|
 | E2E   | Aceptación  |
 
-# Resultados
-![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Random/Monkey%20Todoist.gif)

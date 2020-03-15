@@ -15,15 +15,17 @@ Luego de haber corrido la suite de pruebas para la aplicación RedReader limpia 
 * Al ingresar al menú flotante, y darle tap a _Accounts_, esta no abre.
 * Al ingresar al menú flotante, y darle tap a _Themes_, esta redirige a _Accounts_.
 
+## Errores descubiertos con pruebas exploratorias
+
+* Spinner es de otro color.
+
+![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%204.png)
+
 ## Errores descubiertos con Visual Regression testing
 
 * Banner es de otro color.
 
 ![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%201.png)
-
-* Spinner es de otro color.
-
-![](https://github.com/se-mende/PruebasAutomaticas/blob/master/Parcial%201/Errores/Error%204.png)
 
 * En el menú principal, no hay divisor que dice _Subscribed Subreddits_.
 

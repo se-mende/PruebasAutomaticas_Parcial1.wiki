@@ -27,8 +27,9 @@ Se probó la app RedReader. Esta app es un lector de reddit no oficial de códig
 
 Tipos de pruebas que se realizaron con los elementos anteriores descritos en la estrategia:  
 
-* Links de la página principal
-* Links del menú de configuración
+* Redireccionamientos desde la página principal.
+* Links del menú de configuración: Accounts y Themes.
+* Links del menú About: What´s New.
 
 # Tipos y niveles de pruebas 
 

@@ -26,7 +26,9 @@ Se probó la página web provista para el parcial desde Chrome en un Mac con Mac
 
 Se van a comparar todas aquella pantallas que hacen parte del flujo principal de la aplicación.
 
-
+* Config
+* Login
+* Tasks
 
 # Tipos y niveles de pruebas
 

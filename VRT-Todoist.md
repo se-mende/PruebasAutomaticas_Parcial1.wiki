@@ -21,6 +21,7 @@ Se probó la página web provista para el parcial desde Chrome en un Mac con Mac
 
 * Implementar pruebas visuales de regresión sobre Todoist para ayudar a identificar errores de UI introducidos sobre funcionalidad previa.
 *  Haciendo uso de ResempleJS se van a comparar pantallas en busca de cambios para después poder identificar si hay un error o no
+* Los screenshots a utilizar vienen de las pruebas E2E-BDT que se desarrollaron con tal propósito 
 
 # Funcionalidades a probar 
 

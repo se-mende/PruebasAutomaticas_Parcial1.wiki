@@ -5,6 +5,8 @@ Luego de haber corrido la suite de pruebas para la aplicación RedReader limpia 
 * [Pruebas exploratorias](#errores-descubiertos-con-pruebas-exploratorias)
 * [Visual Regression testing](#errores-descubiertos-con-visual-regression-testing)
 
+Para más detalles dirigirse a las secciones correspondientes.
+
 ## Errores descubiertos con Random Testing
 
 ### 1. Crash What´s New
